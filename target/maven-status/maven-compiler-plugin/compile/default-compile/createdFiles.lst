@@ -1,0 +1,5 @@
+org/ddm/organizations/api/repositories/OrganizationsRepository.class
+org/ddm/organizations/api/services/OrganizationsService.class
+org/ddm/organizations/api/schemas/OrganizationResponse.class
+org/ddm/organizations/api/controllers/OrganizationsController.class
+org/ddm/organizations/config/OrganizationsConfiguration.class

@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html","k":"18"},{"l":"org.ddm.organizations.api.controllers"},{"l":"org.ddm.organizations.api.repositories"},{"l":"org.ddm.organizations.api.schemas"},{"l":"org.ddm.organizations.api.services"},{"l":"org.ddm.organizations.config"}];updateSearchResults();

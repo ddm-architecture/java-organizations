@@ -1,0 +1,5 @@
+org.ddm.organizations.api.controllers
+org.ddm.organizations.api.repositories
+org.ddm.organizations.api.schemas
+org.ddm.organizations.api.services
+org.ddm.organizations.config
